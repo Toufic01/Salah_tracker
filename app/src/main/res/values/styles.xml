@@ -1,0 +1,26 @@
+<resources>
+    <style name="ShapePill">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Chip.Nav" parent="Widget.Material3.Chip.Assist.Elevated">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="chipMinHeight">48dp</item>
+        <item name="chipIconSize">24dp</item>
+        <item name="shapeAppearance">@style/ShapePill</item>
+
+        <!-- white icons -->
+        <item name="chipIconTint">@android:color/white</item>
+
+        <!-- transparent background -->
+        <item name="chipBackgroundColor">@android:color/transparent</item>
+        <item name="chipStrokeColor">@android:color/transparent</item>
+        <item name="chipStrokeWidth">0dp</item>
+
+        <item name="checkedIconVisible">false</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:textColor">@android:color/transparent</item>
+    </style>
+</resources>

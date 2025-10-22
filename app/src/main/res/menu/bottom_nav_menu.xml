@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/tab_prayers"
+        android:icon="@drawable/mosque"
+        android:title="Prayers" />
+
+    <item android:id="@+id/tab_habits"
+        android:icon="@drawable/ic_habbit"
+        android:title="Habits" />
+
+    <item android:id="@+id/tab_todos"
+        android:icon="@drawable/todo"
+        android:title="Todo" />
+
+    <item android:id="@+id/tab_meals"
+        android:icon="@drawable/meal"
+        android:title="Meals" />
+
+    <item android:id="@+id/tab_walk"
+        android:icon="@drawable/walk"
+        android:title="Walk" />
+</menu>

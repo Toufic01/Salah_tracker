@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_gravity="left|start"
+    android:layout_marginStart="-8dp"
+    android:layout_marginLeft="-8dp"
+    android:paddingStart="0dp"
+    android:background="@drawable/lang_toggle_track"
+    android:paddingLeft="0dp">
+
+    <TextView
+        android:id="@+id/btnEnglish"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="40dp"
+        android:paddingHorizontal="10dp"
+        android:includeFontPadding="false"
+        android:gravity="center"
+        android:text="En"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:id="@+id/btnBangla"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="40dp"
+        android:paddingHorizontal="10dp"
+        android:includeFontPadding="false"
+        android:gravity="center"
+        android:text="BN"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"/>
+</LinearLayout>
